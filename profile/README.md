@@ -1,0 +1,62 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Scraphead Games — indie game studio from Brazil" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/engine-Godot%204-DE6A2B?style=for-the-badge&logo=godotengine&logoColor=F3DCB5&labelColor=191817" alt="Godot 4">
+  <img src="https://img.shields.io/badge/art-pixel%20art-DE6A2B?style=for-the-badge&labelColor=191817" alt="Pixel art">
+  <img src="https://img.shields.io/badge/made%20in-Brazil-DE6A2B?style=for-the-badge&labelColor=191817" alt="Made in Brazil">
+</p>
+
+<p align="center">
+  <b>Scraphead Games</b> is an independent game studio from Brazil.<br>
+  We build pixel-art games in Godot, held together with scrap, static and stubborn ideas.
+</p>
+
+---
+
+## 🎮 Games in development
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/abyss-riders.png" alt="Abyss Riders" width="100%">
+      <h3>Abyss Riders</h3>
+      <p>Roguelite racing and combat in 2D pixel art. A gothic, heavy-metal action RPG on wheels: drift through lava tracks, gun down rivals and forge your build between runs.</p>
+      <p><code>roguelite</code> <code>racing</code> <code>ARPG</code> <code>Godot 4.7</code></p>
+      <p>🔧 <i>In development</i></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/age-of-silence-roots.png" alt="Age of Silence: Roots" width="100%">
+      <h3>Age of Silence: Roots</h3>
+      <p>A village-building game set centuries after the fall of the old world. Gather a handful of survivors, grow a settlement among the ruins and uncover what silenced everything.</p>
+      <p><code>village builder</code> <code>post-apocalyptic</code> <code>isometric</code> <code>Godot 4</code></p>
+      <p>🔧 <i>In development</i></p>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ How we work
+
+- **Engine:** Godot 4, GDScript
+- **Art:** pixel art with a hand-made, worn-metal look
+- **Approach:** small team, fast prototypes, lots of playtesting
+
+---
+
+<details>
+<summary><b>🇧🇷 Em português</b></summary>
+<br>
+
+A **Scraphead Games** é um estúdio independente de jogos do Brasil. Fazemos jogos em pixel art no Godot, montados com sucata, estática e ideias teimosas.
+
+**Em desenvolvimento**
+
+- **Abyss Riders** — roguelite de corrida e combate em pixel art 2D. Um ARPG gótico e heavy metal sobre rodas: derrape em pistas de lava, derrube rivais e monte sua build entre as corridas.
+- **Age of Silence: Roots** — jogo de construção de vila séculos depois da queda do velho mundo. Reúna um punhado de sobreviventes, faça a vila crescer entre as ruínas e descubra o que silenciou tudo.
+
+</details>
+
+<p align="center">
+  <img src="assets/footer.png" alt="" width="96">
+</p>
