@@ -3,14 +3,22 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/engine-Godot%204-DE6A2B?style=for-the-badge&logo=godotengine&logoColor=F3DCB5&labelColor=191817" alt="Godot 4">
+  <img src="https://img.shields.io/badge/Godot-DE6A2B?style=for-the-badge&logo=godotengine&logoColor=F3DCB5&labelColor=191817" alt="Godot">
+  <img src="https://img.shields.io/badge/Unity-DE6A2B?style=for-the-badge&logo=unity&logoColor=F3DCB5&labelColor=191817" alt="Unity">
+  <img src="https://img.shields.io/badge/Unreal%20Engine-DE6A2B?style=for-the-badge&logo=unrealengine&logoColor=F3DCB5&labelColor=191817" alt="Unreal Engine">
   <img src="https://img.shields.io/badge/art-pixel%20art-DE6A2B?style=for-the-badge&labelColor=191817" alt="Pixel art">
   <img src="https://img.shields.io/badge/made%20in-Brazil-DE6A2B?style=for-the-badge&labelColor=191817" alt="Made in Brazil">
 </p>
 
 <p align="center">
   <b>Scraphead Games</b> is an independent game studio from Brazil.<br>
-  We build pixel-art games in Godot, held together with scrap, static and stubborn ideas.
+  We build games in Godot, Unity and Unreal Engine, held together with scrap, static and stubborn ideas.
+</p>
+
+<p align="center">
+  <a href="https://www.scrapheadgames.com"><img src="https://img.shields.io/badge/scrapheadgames.com-191817?style=for-the-badge&logo=googlechrome&logoColor=DE6A2B" alt="Website"></a>
+  <a href="https://x.com/scrapheadgames"><img src="https://img.shields.io/badge/@scrapheadgames-191817?style=for-the-badge&logo=x&logoColor=DE6A2B" alt="X"></a>
+  <a href="https://instagram.com/scrapheadgames"><img src="https://img.shields.io/badge/@scrapheadgames-191817?style=for-the-badge&logo=instagram&logoColor=DE6A2B" alt="Instagram"></a>
 </p>
 
 ---
@@ -38,7 +46,7 @@
 
 ## 🛠️ How we work
 
-- **Engine:** Godot 4, GDScript
+- **Engines:** Godot (GDScript), Unity (C#) and Unreal Engine
 - **Art:** pixel art with a hand-made, worn-metal look
 - **Approach:** small team, fast prototypes, lots of playtesting
 
@@ -48,12 +56,14 @@
 <summary><b>🇧🇷 Em português</b></summary>
 <br>
 
-A **Scraphead Games** é um estúdio independente de jogos do Brasil. Fazemos jogos em pixel art no Godot, montados com sucata, estática e ideias teimosas.
+A **Scraphead Games** é um estúdio independente de jogos do Brasil. Fazemos jogos no Godot, na Unity e na Unreal Engine, montados com sucata, estática e ideias teimosas.
 
 **Em desenvolvimento**
 
 - **Abyss Riders** — roguelite de corrida e combate em pixel art 2D. Um ARPG gótico e heavy metal sobre rodas: derrape em pistas de lava, derrube rivais e monte sua build entre as corridas.
 - **Age of Silence: Roots** — jogo de construção de vila séculos depois da queda do velho mundo. Reúna um punhado de sobreviventes, faça a vila crescer entre as ruínas e descubra o que silenciou tudo.
+
+Site: [scrapheadgames.com](https://www.scrapheadgames.com) · X: [@scrapheadgames](https://x.com/scrapheadgames) · Instagram: [@scrapheadgames](https://instagram.com/scrapheadgames)
 
 </details>
 
