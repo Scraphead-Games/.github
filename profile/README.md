@@ -27,6 +27,15 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <img src="assets/the-lightkeeper.png" alt="The Lightkeeper" width="100%">
+      <h3>The Lightkeeper <sup>🆕 newest</sup></h3>
+      <p>Guide boats through the night with your lighthouse beam, and keep what lives in the dark away from them. Top-down pixel art with real 2D light: outside the beam the sea stays almost black, so rocks and threats only show up when you light them.</p>
+      <p><code>top-down</code> <code>escort</code> <code>light &amp; shadow</code> <code>Godot 4.7</code></p>
+      <p>🧪 <i>Prototype</i> · art shown is concept art</p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="assets/abyss-riders.png" alt="Abyss Riders" width="100%">
       <h3>Abyss Riders</h3>
@@ -60,6 +69,7 @@ A **Scraphead Games** é um estúdio independente de jogos do Brasil. Fazemos jo
 
 **Em desenvolvimento**
 
+- **The Lightkeeper** (o mais novo) — guie barcos pela noite com a luz do seu farol, e não deixe o que vive no escuro chegar perto. Pixel art top-down com luz 2D de verdade: fora do feixe o mar fica quase preto. Em protótipo; a imagem é arte conceitual.
 - **Abyss Riders** — roguelite de corrida e combate em pixel art 2D. Um ARPG gótico e heavy metal sobre rodas: derrape em pistas de lava, derrube rivais e monte sua build entre as corridas.
 - **Age of Silence: Roots** — jogo de construção de vila séculos depois da queda do velho mundo. Reúna um punhado de sobreviventes, faça a vila crescer entre as ruínas e descubra o que silenciou tudo.
 
