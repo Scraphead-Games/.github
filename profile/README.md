@@ -25,16 +25,21 @@
 
 ## 🎮 Games in development
 
-<table>
+<!-- One floating table per game: two columns on wide screens, one on phones. GitHub allows no CSS here. -->
+<table align="left">
   <tr>
-    <td width="50%" valign="top">
+    <td width="400" valign="top">
       <img src="assets/age-of-silence-sails-of-grass.png" alt="Age of Silence: Sails of Grass" width="100%">
       <h3>Age of Silence: Sails of Grass</h3>
       <p>A story RPG on a plain where nobody has seen the sea. Elian grew up inside a stranded ship, and sets out to find the 41 seconds of voice his mother left him. Painted pixel art, choices that stay made, and turn-based battles with timed attacks and defences.</p>
       <p><code>story RPG</code> <code>turn-based</code> <code>Godot 4.7</code></p>
       <p>🔧 <i>In development</i></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+</table>
+<table align="left">
+  <tr>
+    <td width="400" valign="top">
       <img src="assets/age-of-silence-undercurrent.png" alt="Age of Silence: Undercurrent" width="100%">
       <h3>Age of Silence: Undercurrent</h3>
       <p>A metroidvania about Nara, a travelling tinker crossing a valley whose ancient dam has started working again. Turn scrap into new techniques at the workbench, and decide how to deal with each machine you meet.</p>
@@ -42,15 +47,22 @@
       <p>🔧 <i>In development</i></p>
     </td>
   </tr>
+</table>
+<br clear="all">
+<table align="left">
   <tr>
-    <td width="50%" valign="top">
+    <td width="400" valign="top">
       <img src="assets/age-of-silence-roots.png" alt="Age of Silence: Roots" width="100%">
       <h3>Age of Silence: Roots</h3>
       <p>A village-building game set centuries after the fall of the old world. Gather a handful of survivors, grow a settlement among the ruins and uncover what silenced everything.</p>
       <p><code>village builder</code> <code>post-apocalyptic</code> <code>isometric</code> <code>Godot 4.7</code></p>
       <p>🔧 <i>In development</i></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+</table>
+<table align="left">
+  <tr>
+    <td width="400" valign="top">
       <img src="assets/the-lightkeeper.png" alt="The Lightkeeper" width="100%">
       <h3>The Lightkeeper</h3>
       <p>Guide boats through the night with your lighthouse beam, and keep what lives in the dark away from them. Top-down pixel art with real 2D light: outside the beam the sea stays almost black, so rocks and threats only show up when you light them.</p>
@@ -58,15 +70,22 @@
       <p>🧪 <i>Pre-release</i> · art shown is concept art</p>
     </td>
   </tr>
+</table>
+<br clear="all">
+<table align="left">
   <tr>
-    <td width="50%" valign="top">
+    <td width="400" valign="top">
       <img src="assets/last-stand.png" alt="Last Stand" width="100%">
       <h3>Last Stand</h3>
       <p>Tactical survival in Port Calder, a harbor town where the dead got up and walked. Lead a small band of survivors through isometric, turn-based missions where every shot costs ammo and the noise draws the horde.</p>
       <p><code>tactical RPG</code> <code>survival</code> <code>isometric</code> <code>Godot 4.7</code></p>
       <p>🔧 <i>In development</i></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+</table>
+<table align="left">
+  <tr>
+    <td width="400" valign="top">
       <img src="assets/abyss-riders.png" alt="Abyss Riders" width="100%">
       <h3>Abyss Riders</h3>
       <p>Roguelite racing and combat in 2D pixel art. A gothic, heavy-metal action RPG on wheels: drift through lava tracks, gun down rivals and forge your build between runs.</p>
@@ -75,6 +94,7 @@
     </td>
   </tr>
 </table>
+<br clear="all">
 
 ## 🛠️ How we work
 
